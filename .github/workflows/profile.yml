@@ -1,0 +1,50 @@
+# Baut den Profil-Skin neu: Header, Skills, Repo-Karten, Sprachen, Traffic, README.md.
+name: Profil-Skin
+
+on:
+  schedule:
+    - cron: "41 2 * * *"        # täglich: neue Repos + Traffic
+  push:                          # sofort neu bauen, wenn du Konfiguration oder Vorlage änderst
+    branches: [main, master]
+    paths:
+      - profile.json
+      - README.template.md
+      - scripts/**
+      - .github/workflows/profile.yml
+  workflow_dispatch:             # manuell: Actions -> Profil-Skin -> Run workflow
+
+permissions:
+  contents: write                # damit der Job README.md, assets/ und data/ committen darf
+
+concurrency:                     # nie zwei Läufe gleichzeitig
+  group: profile-skin
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      HAS_TOKEN: ${{ secrets.TRAFFIC_TOKEN != '' }}   # Secrets gehen in "if:" nicht direkt
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Traffic sammeln
+        if: ${{ env.HAS_TOKEN == 'true' }}           # ohne Token übersprungen
+        env:
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+          THEMES: profile
+          METRIC: views
+        run: python3 scripts/traffic_graph.py
+
+      - name: Profil bauen
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_profile.py
+
+      - name: Änderungen committen
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A                     # alles Erzeugte; klappt auch, wenn data/ noch fehlt
+          git diff --cached --quiet || git commit -m "Profil-Skin aktualisiert"
+          git push
