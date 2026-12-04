@@ -1,0 +1,44 @@
+{
+  "_hinweis": "Alles hier ist frei änderbar. Nach jedem Push baut die Action Profil-README + Grafiken neu.",
+
+  "lang": "en",
+  "name": "flawlessFlow",
+  "tagline": "student @ HS Landshut  ·  maker  ·  developer",
+  "status_line": "flow ratio 1.00 — calibrated",
+
+  "theme": {
+    "bg":        "#0b0f14",
+    "card":      "#10161e",
+    "border":    "#243042",
+    "text":      "#e6edf3",
+    "muted":     "#8b98a9",
+    "filaments": ["#00ae42", "#ff6b35", "#3a86ff", "#ffbe0b"]
+  },
+
+  "skills": [
+    { "slot": "Code",       "items": ["Java", "Kotlin", "Python", "JavaScript"] },
+    { "slot": "Apps & Web", "items": ["Android", "Jetpack Compose", "HTML / CSS", "Bootstrap", "Three.js"] },
+    { "slot": "Make",       "items": ["Fusion 360", "AutoCAD", "Bambu Studio", "3MF", "G-code"] },
+    { "slot": "Systems",    "items": ["Linux", "Home Assistant", "Raspberry Pi", "Git"] }
+  ],
+
+  "projects": {
+    "pin":  ["makeit-wall"],
+    "hide": [],
+    "max":  6,
+    "sort": "pushed",
+    "include_forks": false
+  },
+
+  "links": [
+    { "label": "MakerWorld", "url": "https://makerworld.com/de/@flowok" },
+    { "label": "LinkedIn",   "url": "" }
+  ],
+
+  "sections": {
+    "skills":    true,
+    "projects":  true,
+    "languages": true,
+    "traffic":   true
+  }
+}
