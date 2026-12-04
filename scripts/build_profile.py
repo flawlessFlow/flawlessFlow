@@ -37,10 +37,10 @@ W = 1000                                                # Breite aller Vollbreit
 
 # Texte in den Grafiken – Sprache über profile.json -> "lang"
 L = {
-    "en": dict(printing="PRINTING", filaments="Loaded filaments", slots="AMS · {n} slots", slot="SLOT",
+    "en": dict(printing="PRINTING", done="DONE", filaments="Loaded filaments", slots="AMS · {n} slots", slot="SLOT",
                updated="updated", no_desc="No description yet.", mix="Material mix", other="Other",
                end="; end of print – thanks for stopping by"),
-    "de": dict(printing="DRUCKT", filaments="Geladene Filamente", slots="AMS · {n} Slots", slot="SLOT",
+    "de": dict(printing="DRUCKT", done="FERTIG", filaments="Geladene Filamente", slots="AMS · {n} Slots", slot="SLOT",
                updated="aktualisiert", no_desc="Noch keine Beschreibung.", mix="Materialmix", other="Sonstige",
                end="; Druck beendet – danke fürs Vorbeischauen"),
 }[CFG.get("lang", "en")]
@@ -130,7 +130,10 @@ def header_svg():
     lh = (bottom - top) / layers                        # Schichthöhe
     tw_ = tw(name, fs, True)
     xa, xb = W / 2 - tw_ / 2 - 14, W / 2 + tw_ / 2 + 14 # Weg der Düse links <-> rechts
-    D, PRINT = 9.0, 0.72                                # 9 s Loop, 72 % davon wird gedruckt
+    # "once" (Standard): einmal drucken, dann stehen bleiben; "loop": endlos wiederholen
+    once = CFG.get("header_animation", "once") != "loop"
+    D, PRINT = (6.5, 0.90) if once else (9.0, 0.72)    # Dauer in s, Anteil davon fürs Drucken
+    REP = 'repeatCount="1" fill="freeze"' if once else 'repeatCount="indefinite"'   # freeze = Endzustand halten
 
     # --- Animationswerte vorberechnen: Clip wächst stufenweise, Düse fährt Schicht für Schicht
     s = PRINT / layers
@@ -145,7 +148,7 @@ def header_svg():
         clip_t.append(f"{t0 + s:.4f}")
         clip_y.append(f"{y:.1f}")
         clip_h.append(f"{(i + 1) * lh:.1f}")
-    noz_t += [PRINT + 0.06, 1]                          # parken oben rechts, warten, neu starten
+    noz_t += [PRINT + 0.06, 1]                          # nach dem Druck rechts neben dem Namen parken
     park = f"{min(xb + 40, W - 40):.1f},{top + 10:.1f}"
     noz_v += [park, park]
     kt = ";".join(f"{t:.4f}" for t in noz_t)
@@ -164,18 +167,27 @@ def header_svg():
         f'<circle cx="11" cy="11" r="1" fill="{T["border"]}"/></pattern>'
         # Grundwert = voll sichtbar -> ohne Animation (z. B. Vorschau) sieht man den fertigen Druck
         f'<clipPath id="c"><rect x="0" y="{top:.1f}" width="{W}" height="{bottom-top:.1f}">'
-        f'<animate attributeName="y" dur="{D}s" repeatCount="indefinite" calcMode="discrete" '
+        f'<animate attributeName="y" dur="{D}s" {REP} calcMode="discrete" '
         f'keyTimes="{";".join(clip_t)}" values="{";".join(clip_y)}"/>'
-        f'<animate attributeName="height" dur="{D}s" repeatCount="indefinite" calcMode="discrete" '
+        f'<animate attributeName="height" dur="{D}s" {REP} calcMode="discrete" '
         f'keyTimes="{";".join(clip_t)}" values="{";".join(clip_h)}"/></rect></clipPath>'
         f'</defs>')]
     o.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="12" fill="url(#dots)"/>')  # Druckbett-Textur
 
     # Statusleiste oben wie am Drucker-Display
+    # LED blinkt während des Drucks; bei "once" danach dauerhaft an
+    stop = f' end="{D}s"' if once else ""
     o.append(f'<circle cx="28" cy="34" r="5" fill="{FIL[0]}"><animate attributeName="opacity" '
-             f'values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>')
-    o.append(f'<text x="42" y="38" fill="{T["muted"]}" font-family="{MONO}" font-size="12" letter-spacing="1">'
-             f'{L["printing"]}  ·  {x(name)}.3mf</text>')
+             f'values="1;.25;1" dur="1.6s" repeatCount="indefinite"{stop}/></circle>')
+    status = f'font-family="{MONO}" font-size="12" letter-spacing="1" fill="{T["muted"]}"'
+    if once:
+        # Grundzustand = FERTIG (für Renderer ohne Animation); während des Drucks steht DRUCKT da
+        o.append(f'<text x="42" y="38" {status} visibility="hidden">{L["printing"]}  ·  {x(name)}.3mf'
+                 f'<set attributeName="visibility" to="visible" begin="0s" dur="{D}s"/></text>')
+        o.append(f'<text x="42" y="38" {status}>{L["done"]}  ·  {x(name)}.3mf'
+                 f'<set attributeName="visibility" to="hidden" begin="0s" dur="{D}s"/></text>')
+    else:
+        o.append(f'<text x="42" y="38" {status}>{L["printing"]}  ·  {x(name)}.3mf</text>')
     for i, c in enumerate(FIL):                          # AMS-Farbpunkte rechts
         o.append(f'<circle cx="{W-28-i*18}" cy="34" r="6" fill="{FIL[len(FIL)-1-i]}" stroke="{T["card"]}" stroke-width="2"/>')
 
@@ -188,8 +200,9 @@ def header_svg():
     o.append(f'<rect x="60" y="{bottom+8:.1f}" width="{W-120}" height="3" rx="1.5" fill="{T["border"]}"/>')
 
     # Düse: Heizblock + Spitze, Spitze sitzt auf (0,0)
-    o.append(f'<g><animateTransform attributeName="transform" type="translate" dur="{D}s" '
-             f'repeatCount="indefinite" keyTimes="{kt}" values="{";".join(noz_v)}"/>'
+    # Grundposition = Parkplatz, damit die Düse auch ohne Animation sinnvoll steht
+    o.append(f'<g transform="translate({park})"><animateTransform attributeName="transform" type="translate" '
+             f'dur="{D}s" {REP} keyTimes="{kt}" values="{";".join(noz_v)}"/>'
              f'<rect x="-15" y="-46" width="30" height="22" rx="3" fill="{T["muted"]}"/>'
              f'<rect x="-15" y="-46" width="30" height="5" rx="2" fill="{FIL[1]}"/>'
              f'<polygon points="-8,-24 8,-24 3,-3 -3,-3" fill="#c9d1d9"/>'
