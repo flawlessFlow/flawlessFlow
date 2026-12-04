@@ -1,0 +1,404 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="963" height="265" viewBox="0 0 963 265" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<style>.c{animation:f .5s ease backwards}@keyframes f{from{opacity:0}}@media (prefers-reduced-motion:reduce){.c{animation:none}}</style>
+<rect x=".5" y=".5" width="962" height="264" rx="10" fill="#10161e" stroke="#243042"/>
+<text x="20" y="32" fill="#e6edf3" font-size="16" font-weight="600">Repo traffic</text>
+<text x="20" y="50" fill="#8b98a9" font-size="11">Views per day across all public repos · last 12 months</text>
+<text x="943" y="34" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">35</text>
+<text x="943" y="50" text-anchor="end" fill="#8b98a9" font-size="10">Best day (25.11.)</text>
+<text x="847" y="34" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">75</text>
+<text x="847" y="50" text-anchor="end" fill="#8b98a9" font-size="10">Clones</text>
+<text x="751" y="34" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">78</text>
+<text x="751" y="50" text-anchor="end" fill="#8b98a9" font-size="10">Views</text>
+<text x="44" y="88" fill="#8b98a9" font-size="10">Dec</text>
+<text x="129" y="88" fill="#8b98a9" font-size="10">Jan</text>
+<text x="197" y="88" fill="#8b98a9" font-size="10">Feb</text>
+<text x="265" y="88" fill="#8b98a9" font-size="10">Mar</text>
+<text x="350" y="88" fill="#8b98a9" font-size="10">Apr</text>
+<text x="418" y="88" fill="#8b98a9" font-size="10">May</text>
+<text x="486" y="88" fill="#8b98a9" font-size="10">Jun</text>
+<text x="571" y="88" fill="#8b98a9" font-size="10">Jul</text>
+<text x="639" y="88" fill="#8b98a9" font-size="10">Aug</text>
+<text x="724" y="88" fill="#8b98a9" font-size="10">Sep</text>
+<text x="792" y="88" fill="#8b98a9" font-size="10">Oct</text>
+<text x="860" y="88" fill="#8b98a9" font-size="10">Nov</text>
+<text x="36" y="107" text-anchor="end" fill="#8b98a9" font-size="9">Mon</text>
+<text x="36" y="141" text-anchor="end" fill="#8b98a9" font-size="9">Wed</text>
+<text x="36" y="175" text-anchor="end" fill="#8b98a9" font-size="9">Fri</text>
+<rect class="c" style="animation-delay:0ms" x="44" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:0ms" x="44" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:0ms" x="44" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:0ms" x="44" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:0ms" x="44" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:0ms" x="44" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:0ms" x="44" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:18ms" x="61" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:18ms" x="61" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:18ms" x="61" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:18ms" x="61" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:18ms" x="61" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:18ms" x="61" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:18ms" x="61" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:36ms" x="78" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:36ms" x="78" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:36ms" x="78" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:36ms" x="78" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:36ms" x="78" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:36ms" x="78" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>20.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:36ms" x="78" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>21.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:54ms" x="95" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>22.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:54ms" x="95" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>23.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:54ms" x="95" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>24.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:54ms" x="95" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>25.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:54ms" x="95" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>26.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:54ms" x="95" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>27.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:54ms" x="95" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>28.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:72ms" x="112" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>29.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:72ms" x="112" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>30.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:72ms" x="112" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>31.12.2025: 0 Views</title></rect>
+<rect class="c" style="animation-delay:72ms" x="112" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:72ms" x="112" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:72ms" x="112" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:72ms" x="112" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:90ms" x="129" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:90ms" x="129" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:90ms" x="129" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:90ms" x="129" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:90ms" x="129" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:90ms" x="129" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:90ms" x="129" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:108ms" x="146" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:108ms" x="146" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:108ms" x="146" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:108ms" x="146" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:108ms" x="146" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:108ms" x="146" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:108ms" x="146" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:126ms" x="163" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:126ms" x="163" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>20.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:126ms" x="163" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>21.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:126ms" x="163" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>22.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:126ms" x="163" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>23.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:126ms" x="163" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>24.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:126ms" x="163" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>25.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:144ms" x="180" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>26.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:144ms" x="180" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>27.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:144ms" x="180" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>28.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:144ms" x="180" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>29.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:144ms" x="180" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>30.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:144ms" x="180" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>31.01.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:144ms" x="180" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:162ms" x="197" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:162ms" x="197" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:162ms" x="197" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:162ms" x="197" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:162ms" x="197" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:162ms" x="197" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:162ms" x="197" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:180ms" x="214" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:180ms" x="214" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:180ms" x="214" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:180ms" x="214" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:180ms" x="214" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:180ms" x="214" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:180ms" x="214" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:198ms" x="231" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:198ms" x="231" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:198ms" x="231" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:198ms" x="231" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:198ms" x="231" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>20.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:198ms" x="231" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>21.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:198ms" x="231" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>22.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:216ms" x="248" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>23.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:216ms" x="248" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>24.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:216ms" x="248" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>25.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:216ms" x="248" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>26.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:216ms" x="248" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>27.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:216ms" x="248" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>28.02.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:216ms" x="248" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:234ms" x="265" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:234ms" x="265" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:234ms" x="265" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:234ms" x="265" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:234ms" x="265" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:234ms" x="265" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:234ms" x="265" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:252ms" x="282" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:252ms" x="282" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:252ms" x="282" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:252ms" x="282" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:252ms" x="282" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:252ms" x="282" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:252ms" x="282" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:270ms" x="299" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:270ms" x="299" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:270ms" x="299" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:270ms" x="299" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:270ms" x="299" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>20.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:270ms" x="299" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>21.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:270ms" x="299" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>22.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:288ms" x="316" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>23.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:288ms" x="316" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>24.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:288ms" x="316" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>25.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:288ms" x="316" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>26.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:288ms" x="316" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>27.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:288ms" x="316" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>28.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:288ms" x="316" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>29.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:306ms" x="333" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>30.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:306ms" x="333" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>31.03.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:306ms" x="333" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:306ms" x="333" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:306ms" x="333" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:306ms" x="333" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:306ms" x="333" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:324ms" x="350" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:324ms" x="350" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:324ms" x="350" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:324ms" x="350" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:324ms" x="350" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:324ms" x="350" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:324ms" x="350" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:342ms" x="367" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:342ms" x="367" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:342ms" x="367" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:342ms" x="367" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:342ms" x="367" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:342ms" x="367" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:342ms" x="367" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:360ms" x="384" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>20.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:360ms" x="384" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>21.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:360ms" x="384" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>22.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:360ms" x="384" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>23.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:360ms" x="384" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>24.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:360ms" x="384" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>25.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:360ms" x="384" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>26.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:378ms" x="401" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>27.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:378ms" x="401" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>28.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:378ms" x="401" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>29.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:378ms" x="401" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>30.04.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:378ms" x="401" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:378ms" x="401" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:378ms" x="401" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:396ms" x="418" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:396ms" x="418" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:396ms" x="418" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:396ms" x="418" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:396ms" x="418" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:396ms" x="418" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:396ms" x="418" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:414ms" x="435" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:414ms" x="435" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:414ms" x="435" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:414ms" x="435" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:414ms" x="435" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:414ms" x="435" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:414ms" x="435" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:432ms" x="452" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:432ms" x="452" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:432ms" x="452" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>20.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:432ms" x="452" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>21.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:432ms" x="452" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>22.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:432ms" x="452" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>23.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:432ms" x="452" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>24.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:450ms" x="469" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>25.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:450ms" x="469" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>26.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:450ms" x="469" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>27.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:450ms" x="469" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>28.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:450ms" x="469" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>29.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:450ms" x="469" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>30.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:450ms" x="469" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>31.05.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:468ms" x="486" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:468ms" x="486" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:468ms" x="486" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:468ms" x="486" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:468ms" x="486" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:468ms" x="486" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:468ms" x="486" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:486ms" x="503" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:486ms" x="503" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:486ms" x="503" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:486ms" x="503" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:486ms" x="503" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:486ms" x="503" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:486ms" x="503" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:504ms" x="520" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:504ms" x="520" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:504ms" x="520" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:504ms" x="520" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:504ms" x="520" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:504ms" x="520" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>20.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:504ms" x="520" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>21.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:522ms" x="537" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>22.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:522ms" x="537" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>23.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:522ms" x="537" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>24.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:522ms" x="537" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>25.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:522ms" x="537" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>26.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:522ms" x="537" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>27.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:522ms" x="537" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>28.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:540ms" x="554" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>29.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:540ms" x="554" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>30.06.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:540ms" x="554" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:540ms" x="554" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:540ms" x="554" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:540ms" x="554" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:540ms" x="554" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:558ms" x="571" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:558ms" x="571" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:558ms" x="571" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:558ms" x="571" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:558ms" x="571" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:558ms" x="571" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:558ms" x="571" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:576ms" x="588" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:576ms" x="588" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:576ms" x="588" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:576ms" x="588" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:576ms" x="588" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:576ms" x="588" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:576ms" x="588" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:594ms" x="605" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>20.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:594ms" x="605" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>21.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:594ms" x="605" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>22.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:594ms" x="605" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>23.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:594ms" x="605" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>24.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:594ms" x="605" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>25.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:594ms" x="605" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>26.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:612ms" x="622" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>27.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:612ms" x="622" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>28.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:612ms" x="622" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>29.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:612ms" x="622" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>30.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:612ms" x="622" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>31.07.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:612ms" x="622" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:612ms" x="622" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:630ms" x="639" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:630ms" x="639" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:630ms" x="639" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:630ms" x="639" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:630ms" x="639" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:630ms" x="639" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:630ms" x="639" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:648ms" x="656" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:648ms" x="656" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:648ms" x="656" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:648ms" x="656" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:648ms" x="656" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:648ms" x="656" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:648ms" x="656" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:666ms" x="673" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:666ms" x="673" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:666ms" x="673" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:666ms" x="673" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>20.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:666ms" x="673" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>21.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:666ms" x="673" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>22.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:666ms" x="673" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>23.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:684ms" x="690" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>24.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:684ms" x="690" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>25.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:684ms" x="690" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>26.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:684ms" x="690" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>27.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:684ms" x="690" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>28.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:684ms" x="690" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>29.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:684ms" x="690" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>30.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:702ms" x="707" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>31.08.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:702ms" x="707" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:702ms" x="707" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:702ms" x="707" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:702ms" x="707" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:702ms" x="707" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:702ms" x="707" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:720ms" x="724" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:720ms" x="724" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:720ms" x="724" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:720ms" x="724" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:720ms" x="724" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:720ms" x="724" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:720ms" x="724" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:738ms" x="741" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:738ms" x="741" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:738ms" x="741" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:738ms" x="741" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:738ms" x="741" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:738ms" x="741" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:738ms" x="741" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>20.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:756ms" x="758" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>21.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:756ms" x="758" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>22.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:756ms" x="758" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>23.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:756ms" x="758" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>24.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:756ms" x="758" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>25.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:756ms" x="758" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>26.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:756ms" x="758" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>27.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:774ms" x="775" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>28.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:774ms" x="775" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>29.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:774ms" x="775" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>30.09.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:774ms" x="775" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:774ms" x="775" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:774ms" x="775" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:774ms" x="775" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:792ms" x="792" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:792ms" x="792" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:792ms" x="792" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:792ms" x="792" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:792ms" x="792" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:792ms" x="792" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:792ms" x="792" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:810ms" x="809" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:810ms" x="809" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:810ms" x="809" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:810ms" x="809" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:810ms" x="809" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:810ms" x="809" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:810ms" x="809" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:828ms" x="826" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:828ms" x="826" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>20.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:828ms" x="826" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>21.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:828ms" x="826" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>22.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:828ms" x="826" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>23.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:828ms" x="826" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>24.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:828ms" x="826" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>25.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:846ms" x="843" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>26.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:846ms" x="843" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>27.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:846ms" x="843" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>28.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:846ms" x="843" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>29.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:846ms" x="843" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>30.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:846ms" x="843" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>31.10.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:846ms" x="843" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>01.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:864ms" x="860" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>02.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:864ms" x="860" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>03.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:864ms" x="860" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>04.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:864ms" x="860" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>05.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:864ms" x="860" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>06.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:864ms" x="860" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>07.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:864ms" x="860" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>08.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:882ms" x="877" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>09.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:882ms" x="877" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>10.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:882ms" x="877" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>11.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:882ms" x="877" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>12.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:882ms" x="877" y="164" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>13.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:882ms" x="877" y="181" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>14.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:882ms" x="877" y="198" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>15.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:900ms" x="894" y="96" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>16.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:900ms" x="894" y="113" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>17.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:900ms" x="894" y="130" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>18.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:900ms" x="894" y="147" width="14" height="14" rx="2" fill="#1e2837" fill-opacity=".35"><title>19.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:900ms" x="894" y="164" width="14" height="14" rx="2" fill="#0b4429" fill-opacity=".35"><title>20.11.2026: 3 Views</title></rect>
+<rect class="c" style="animation-delay:900ms" x="894" y="181" width="14" height="14" rx="2" fill="#1e2837"><title>21.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:900ms" x="894" y="198" width="14" height="14" rx="2" fill="#1e2837"><title>22.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:918ms" x="911" y="96" width="14" height="14" rx="2" fill="#1e2837"><title>23.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:918ms" x="911" y="113" width="14" height="14" rx="2" fill="#03903b"><title>24.11.2026: 27 Views</title></rect>
+<rect class="c" style="animation-delay:918ms" x="911" y="130" width="14" height="14" rx="2" fill="#00ae42"><title>25.11.2026: 35 Views</title></rect>
+<rect class="c" style="animation-delay:918ms" x="911" y="147" width="14" height="14" rx="2" fill="#0b4429"><title>26.11.2026: 1 Views</title></rect>
+<rect class="c" style="animation-delay:918ms" x="911" y="164" width="14" height="14" rx="2" fill="#1e2837"><title>27.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:918ms" x="911" y="181" width="14" height="14" rx="2" fill="#0b4429"><title>28.11.2026: 3 Views</title></rect>
+<rect class="c" style="animation-delay:918ms" x="911" y="198" width="14" height="14" rx="2" fill="#03903b"><title>29.11.2026: 6 Views</title></rect>
+<rect class="c" style="animation-delay:936ms" x="928" y="96" width="14" height="14" rx="2" fill="#1e2837"><title>30.11.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:936ms" x="928" y="113" width="14" height="14" rx="2" fill="#0b4429"><title>01.12.2026: 3 Views</title></rect>
+<rect class="c" style="animation-delay:936ms" x="928" y="130" width="14" height="14" rx="2" fill="#1e2837"><title>02.12.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:936ms" x="928" y="147" width="14" height="14" rx="2" fill="#1e2837"><title>03.12.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:936ms" x="928" y="164" width="14" height="14" rx="2" fill="#1e2837"><title>04.12.2026: 0 Views</title></rect>
+<text x="44" y="241" fill="#8b98a9" font-size="10">tracked since 21.11.2026 · 2 repos · Top: makeit-wall</text>
+<text x="810" y="241" text-anchor="end" fill="#8b98a9" font-size="10">Less</text>
+<rect x="816" y="232" width="14" height="14" rx="2" fill="#1e2837"/>
+<rect x="833" y="232" width="14" height="14" rx="2" fill="#0b4429"/>
+<rect x="850" y="232" width="14" height="14" rx="2" fill="#076a32"/>
+<rect x="867" y="232" width="14" height="14" rx="2" fill="#03903b"/>
+<rect x="884" y="232" width="14" height="14" rx="2" fill="#00ae42"/>
+<text x="903" y="241" fill="#8b98a9" font-size="10">More</text>
+</svg>
