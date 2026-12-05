@@ -5,9 +5,9 @@
 <text x="20" y="50" fill="#8b98a9" font-size="11">Views per day across all public repos · last 12 months</text>
 <text x="943" y="34" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">35</text>
 <text x="943" y="50" text-anchor="end" fill="#8b98a9" font-size="10">Best day (25.11.)</text>
-<text x="847" y="34" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">75</text>
+<text x="847" y="34" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">110</text>
 <text x="847" y="50" text-anchor="end" fill="#8b98a9" font-size="10">Clones</text>
-<text x="751" y="34" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">78</text>
+<text x="751" y="34" text-anchor="end" fill="#e6edf3" font-size="18" font-weight="700">101</text>
 <text x="751" y="50" text-anchor="end" fill="#8b98a9" font-size="10">Views</text>
 <text x="44" y="88" fill="#8b98a9" font-size="10">Dec</text>
 <text x="129" y="88" fill="#8b98a9" font-size="10">Jan</text>
@@ -387,12 +387,13 @@
 <rect class="c" style="animation-delay:918ms" x="911" y="147" width="14" height="14" rx="2" fill="#0b4429"><title>26.11.2026: 1 Views</title></rect>
 <rect class="c" style="animation-delay:918ms" x="911" y="164" width="14" height="14" rx="2" fill="#1e2837"><title>27.11.2026: 0 Views</title></rect>
 <rect class="c" style="animation-delay:918ms" x="911" y="181" width="14" height="14" rx="2" fill="#0b4429"><title>28.11.2026: 3 Views</title></rect>
-<rect class="c" style="animation-delay:918ms" x="911" y="198" width="14" height="14" rx="2" fill="#03903b"><title>29.11.2026: 6 Views</title></rect>
+<rect class="c" style="animation-delay:918ms" x="911" y="198" width="14" height="14" rx="2" fill="#076a32"><title>29.11.2026: 6 Views</title></rect>
 <rect class="c" style="animation-delay:936ms" x="928" y="96" width="14" height="14" rx="2" fill="#1e2837"><title>30.11.2026: 0 Views</title></rect>
 <rect class="c" style="animation-delay:936ms" x="928" y="113" width="14" height="14" rx="2" fill="#0b4429"><title>01.12.2026: 3 Views</title></rect>
 <rect class="c" style="animation-delay:936ms" x="928" y="130" width="14" height="14" rx="2" fill="#1e2837"><title>02.12.2026: 0 Views</title></rect>
 <rect class="c" style="animation-delay:936ms" x="928" y="147" width="14" height="14" rx="2" fill="#1e2837"><title>03.12.2026: 0 Views</title></rect>
-<rect class="c" style="animation-delay:936ms" x="928" y="164" width="14" height="14" rx="2" fill="#1e2837"><title>04.12.2026: 0 Views</title></rect>
+<rect class="c" style="animation-delay:936ms" x="928" y="164" width="14" height="14" rx="2" fill="#03903b"><title>04.12.2026: 23 Views</title></rect>
+<rect class="c" style="animation-delay:936ms" x="928" y="181" width="14" height="14" rx="2" fill="#1e2837"><title>05.12.2026: 0 Views</title></rect>
 <text x="44" y="241" fill="#8b98a9" font-size="10">tracked since 21.11.2026 · 2 repos · Top: makeit-wall</text>
 <text x="810" y="241" text-anchor="end" fill="#8b98a9" font-size="10">Less</text>
 <rect x="816" y="232" width="14" height="14" rx="2" fill="#1e2837"/>
