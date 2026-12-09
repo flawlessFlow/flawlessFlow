@@ -20,6 +20,11 @@ G28 ; home – ready for the next project
 <a href="https://github.com/flawlessFlow/makeit-wall"><img src="assets/repos/makeit-wall.svg" alt="makeit-wall" width="49%"></a>
 </p>
 
+### 🧾 Print log
+<img src="assets/contributions.svg" alt="Contributions" width="100%">
+
+<img src="assets/activity.svg" alt="Activity" width="100%">
+
 ### 📊 Material mix
 <img src="assets/languages.svg" alt="Languages" width="100%">
 
