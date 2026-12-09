@@ -53,7 +53,7 @@ SHD = mix(BG, "#3a4560", .35)                          # Schatten unten rechts â
 HI = mix(BG, "#ffffff", .85)                           # Licht oben links
 FIL = T["filaments"]                                   # Spulenfarben der Slots
 # Sprachfarben nach Anteil: groÃŸe Anteile -> Hauptfarben, Meerblau erst bei kleinen; ab Platz 8 "Other"
-LANG_COLS = [ACC, FIL[1 % len(FIL)], FIL[2 % len(FIL)], FIL[3 % len(FIL)], SEA, SEA2, MUTED]
+LANG_COLS = [ACC, mix(TEXT, BG, .1), mix(MUTED, BG, .45), mix(ACC, "#ffffff", .55), SEA, SEA2, MUTED]
 OTHER_COL = mix(BG, "#000000", .07)
 SANS = "Inter,-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,Consolas,Menlo,monospace"

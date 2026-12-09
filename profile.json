@@ -12,7 +12,7 @@
     "muted": "#8a93a3",
     "accent": "#ff5a5f",
     "accent2": "#6f84f0",
-    "filaments": ["#ff5a5f", "#4a5263", "#b9c1cd", "#ffb1b3"]
+    "filaments": ["#ff5a5f", "#4a5263", "#6f84f0", "#ffb1b3"]
   },
   "about": [
     { "icon": "school", "text": "Student @ HAW Landshut" },
