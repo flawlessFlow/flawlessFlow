@@ -44,17 +44,34 @@ def mix(c1, c2, t):
     return "#" + "".join(f"{round(p + (q - p) * t):02x}" for p, q in zip(a, b))
 
 
-T = CFG["theme"]
-BG, TEXT, MUTED = T["bg"], T["text"], T["muted"]
-ACC, SEA = T["accent"], T["accent2"]                   # Koralle (Hauptakzent), Meerblau (kleiner Akzent)
-ACC2 = mix(ACC, "#ffffff", .3)                         # helle Koralle für Verläufe
-SEA2 = mix(SEA, "#ffffff", .5)
-SHD = mix(BG, "#3a4560", .35)                          # Schatten unten rechts – automatisch aus BG
-HI = mix(BG, "#ffffff", .85)                           # Licht oben links
-FIL = T["filaments"]                                   # Spulenfarben der Slots
-# Sprachfarben nach Anteil: große Anteile -> Hauptfarben, Meerblau erst bei kleinen; ab Platz 8 "Other"
-LANG_COLS = [ACC, mix(TEXT, BG, .1), mix(MUTED, BG, .45), mix(ACC, "#ffffff", .55), SEA, SEA2, MUTED]
-OTHER_COL = mix(BG, "#000000", .07)
+def is_dark(c):
+    r, g, b = (int(c[i:i+2], 16) for i in (1, 3, 5))
+    return (0.299 * r + 0.587 * g + 0.114 * b) < 128
+
+
+def apply_theme(t):
+    """Setzt alle Design-Tokens für ein Theme (hell oder dunkel). Schatten werden aus bg abgeleitet."""
+    global BG, TEXT, MUTED, ACC, SEA, ACC2, SEA2, SHD, HI, SHD_OP, HI_OP, FIL, LANG_COLS, OTHER_COL, NEUTRAL, DARK
+    BG, TEXT, MUTED = t["bg"], t["text"], t["muted"]
+    ACC, SEA = t["accent"], t["accent2"]               # Koralle (Hauptakzent), Meerblau (kleiner Akzent)
+    DARK = is_dark(BG)
+    ACC2 = mix(ACC, "#ffffff", .3)                     # helle Koralle für Verläufe
+    SEA2 = mix(SEA, "#ffffff", .5) if not DARK else mix(SEA, BG, .45)
+    if DARK:   # mattschwarz: tiefer schwarzer Schatten, nur ein Hauch Licht oben links (sonst "Glühen")
+        SHD, SHD_OP = "#000000", .85
+        HI, HI_OP = mix(BG, "#ffffff", .08), .8
+        NEUTRAL = mix(BG, "#ffffff", .07)              # leere Kalenderzellen, Hintergrund-Rillen
+    else:
+        SHD, SHD_OP = mix(BG, "#3a4560", .35), .55
+        HI, HI_OP = mix(BG, "#ffffff", .85), .95
+        NEUTRAL = mix(BG, "#000000", .05)
+    FIL = t["filaments"]                               # Spulenfarben der Slots
+    # Sprachfarben nach Anteil: große Anteile -> Hauptfarben, Meerblau erst bei kleinen; ab Platz 8 "Other"
+    LANG_COLS = [ACC, mix(TEXT, BG, .1), mix(MUTED, BG, .45), mix(ACC, "#ffffff", .55), SEA, SEA2, MUTED]
+    OTHER_COL = mix(NEUTRAL, TEXT, .08)
+
+
+apply_theme(CFG["theme"])
 SANS = "Inter,-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,Consolas,Menlo,monospace"
 W = 800
@@ -107,19 +124,19 @@ def defs(extra=""):
     return (
         "<defs>"
         f'<filter id="up" x="-40%" y="-40%" width="180%" height="180%">'
-        f'<feDropShadow dx="7" dy="7" stdDeviation="8" flood-color="{SHD}" flood-opacity=".55"/>'
-        f'<feDropShadow dx="-7" dy="-7" stdDeviation="8" flood-color="{HI}" flood-opacity=".95"/></filter>'
+        f'<feDropShadow dx="7" dy="7" stdDeviation="8" flood-color="{SHD}" flood-opacity="{SHD_OP}"/>'
+        f'<feDropShadow dx="-7" dy="-7" stdDeviation="8" flood-color="{HI}" flood-opacity="{HI_OP}"/></filter>'
         f'<filter id="up2" x="-40%" y="-40%" width="180%" height="180%">'
-        f'<feDropShadow dx="3" dy="3" stdDeviation="3.5" flood-color="{SHD}" flood-opacity=".6"/>'
-        f'<feDropShadow dx="-3" dy="-3" stdDeviation="3.5" flood-color="{HI}" flood-opacity="1"/></filter>'
+        f'<feDropShadow dx="3" dy="3" stdDeviation="3.5" flood-color="{SHD}" flood-opacity="{SHD_OP}"/>'
+        f'<feDropShadow dx="-3" dy="-3" stdDeviation="3.5" flood-color="{HI}" flood-opacity="{HI_OP}"/></filter>'
         # Innenschatten = Form minus versetzte weichgezeichnete Form
         f'<filter id="in" x="-5%" y="-5%" width="110%" height="110%">'
         f'<feOffset dx="3" dy="3" in="SourceAlpha" result="o1"/><feGaussianBlur stdDeviation="2.5" in="o1" result="b1"/>'
         f'<feComposite in="SourceAlpha" in2="b1" operator="arithmetic" k2="1" k3="-1" result="s1"/>'
-        f'<feFlood flood-color="{SHD}" flood-opacity=".75"/><feComposite in2="s1" operator="in" result="d"/>'
+        f'<feFlood flood-color="{SHD}" flood-opacity="{min(1, SHD_OP + .2)}"/><feComposite in2="s1" operator="in" result="d"/>'
         f'<feOffset dx="-3" dy="-3" in="SourceAlpha" result="o2"/><feGaussianBlur stdDeviation="2.5" in="o2" result="b2"/>'
         f'<feComposite in="SourceAlpha" in2="b2" operator="arithmetic" k2="1" k3="-1" result="s2"/>'
-        f'<feFlood flood-color="{HI}" flood-opacity="1"/><feComposite in2="s2" operator="in" result="l"/>'
+        f'<feFlood flood-color="{HI}" flood-opacity="{HI_OP}"/><feComposite in2="s2" operator="in" result="l"/>'
         f'<feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="d"/><feMergeNode in="l"/></feMerge></filter>'
         f'<linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{ACC2}"/>'
         f'<stop offset="1" stop-color="{ACC}"/></linearGradient>{extra}</defs>')
@@ -394,7 +411,7 @@ def skills_svg(groups):
             o.append(f'<circle cx="{cx_}" cy="{cy_}" r="44" fill="{BG}" filter="url(#up2)"/>'
                      f'<circle cx="{cx_}" cy="{cy_}" r="36" fill="{col}"/>')
             for rr in (31, 26, 21):
-                o.append(f'<circle cx="{cx_}" cy="{cy_}" r="{rr}" fill="none" stroke="#000" stroke-opacity=".1"/>')
+                o.append(f'<circle cx="{cx_}" cy="{cy_}" r="{rr}" fill="none" stroke="{"#fff" if DARK else "#000"}" stroke-opacity=".1"/>')
             o.append(f'<circle cx="{cx_}" cy="{cy_}" r="15" fill="{BG}" filter="url(#in)"/>')
             o.append(f'<g class="sp" style="animation-delay:-{idx*1.1}s">' + "".join(
                 f'<rect x="{cx_-1.5}" y="{cy_-11}" width="3" height="22" rx="1.5" fill="{MUTED}" '
@@ -470,7 +487,7 @@ def heatmap(title, sub, stats, values, since=None):
     nz = sorted(v for v in vals if v)
     th = [nz[min(len(nz) - 1, int(p * len(nz)))] for p in (.25, .5, .75)] if nz else [1, 2, 3]
     lv = lambda v: 0 if v <= 0 else 1 + sum(v > t for t in th)
-    levels = [mix(BG, "#000000", .05)] + [mix(BG, ACC, k) for k in (.3, .55, .8, 1.0)]
+    levels = [NEUTRAL] + [mix(BG, ACC, k) for k in (.3, .55, .8, 1.0)]
     pad, left = 48, 84
     step = (W - left - pad) / 53
     cell = step - 3
@@ -625,7 +642,10 @@ def button_svg(text, primary):
 
 # ================================================================= README
 def img(path, alt, width="100%"):
-    return f'<img src="{path}" alt="{x(alt)}" width="{width}">'
+    """path zeigt auf assets/light/…; die dunkle Variante liegt gleichnamig in assets/dark/."""
+    dark = path.replace("assets/light/", "assets/dark/", 1)
+    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{dark}">'
+            f'<img src="{path}" alt="{x(alt)}" width="{width}"></picture>')
 
 
 def build_readme(parts):
@@ -643,35 +663,19 @@ def build_readme(parts):
     return "<!-- automatisch erzeugt – bitte README.template.md / profile.json bearbeiten -->\n" + text
 
 
+THEME_DIR = "light"
+
+
 def write(rel, content):
-    p = ASSETS / rel
+    """Schreibt nach assets/<light|dark>/rel und gibt den Pfad für die README zurück."""
+    p = ASSETS / THEME_DIR / rel
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(content, encoding="utf-8")
-    return f"assets/{rel}"
+    return f"assets/{THEME_DIR}/{rel}"
 
 
-def main():
-    now = datetime.now(timezone.utc).replace(tzinfo=None)
-    sec = CFG.get("sections", {})
-    on = lambda k: sec.get(k, True)
-    if DEMO:
-        n = int(sys.argv[sys.argv.index("--demo") + 1]) if len(sys.argv) > sys.argv.index("--demo") + 1 else 0
-        repos, contrib, traffic = demo_data(n)
-    else:
-        repos, contrib, traffic = fetch_repos(), None, load_traffic()
-        if on("contributions") or on("activity"):
-            try:
-                contrib = fetch_contrib(now)
-            except Exception as e:
-                print(f"Contributions übersprungen: {e}")
-
-    # alte Dateien aufräumen (frühere Skin-Versionen, gelöschte Repos, entfernte Links)
-    ASSETS.mkdir(exist_ok=True)
-    for old in list(ASSETS.glob("repos/*.svg")) + list(ASSETS.glob("links/*.svg")) + \
-            [ASSETS / n for n in ("footer.svg", "traffic-profile.svg", "traffic-github-dark.svg", "traffic-github-light.svg")]:
-        if old.exists():
-            old.unlink()
-
+def render(repos, contrib, traffic, now, on):
+    """Alle Grafiken für das aktuell gesetzte Theme bauen; liefert die README-Bausteine."""
     ranking = language_ranking(repos)
     lang_col = {k: (LANG_COLS[i] if i < len(LANG_COLS) else OTHER_COL) for i, (k, _) in enumerate(ranking)}
     parts = {"HEADER": f'<p align="center">{img(write("header.svg", header_svg()), CFG["name"])}</p>'}
@@ -716,6 +720,39 @@ def main():
                 for i, l in enumerate(links)]
         if btns:
             parts["LINKS"] = '<p align="center">\n' + "\n".join(btns) + "\n</p>"
+
+    return parts
+
+
+def main():
+    now = datetime.now(timezone.utc).replace(tzinfo=None)
+    sec = CFG.get("sections", {})
+    on = lambda k: sec.get(k, True)
+    if DEMO:
+        n = int(sys.argv[sys.argv.index("--demo") + 1]) if len(sys.argv) > sys.argv.index("--demo") + 1 else 0
+        repos, contrib, traffic = demo_data(n)
+    else:
+        repos, contrib, traffic = fetch_repos(), None, load_traffic()
+        if on("contributions") or on("activity"):
+            try:
+                contrib = fetch_contrib(now)
+            except Exception as e:
+                print(f"Contributions übersprungen: {e}")
+
+    # alles Erzeugte neu aufbauen: alte Dateien (frühere Versionen, gelöschte Repos, Links) weg
+    import shutil
+    ASSETS.mkdir(exist_ok=True)
+    for old in ASSETS.iterdir():
+        shutil.rmtree(old) if old.is_dir() else old.unlink()
+
+    global THEME_DIR
+    # dunkles Theme zuerst bauen, helles zuletzt -> README-Pfade zeigen auf light/, <picture> ergänzt dark/
+    THEME_DIR = "dark"
+    apply_theme(CFG.get("theme_dark", CFG["theme"]))
+    render(repos, contrib, traffic, now, on)
+    THEME_DIR = "light"
+    apply_theme(CFG["theme"])
+    parts = render(repos, contrib, traffic, now, on)
 
     (ROOT / "README.md").write_text(build_readme(parts), encoding="utf-8")
     print(f"ok: {len(repos)} Repos, Abschnitte: {', '.join(parts)}")

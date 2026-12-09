@@ -14,6 +14,15 @@
     "accent2": "#6f84f0",
     "filaments": ["#ff5a5f", "#4a5263", "#6f84f0", "#ffb1b3"]
   },
+  "theme_dark": {
+    "_info": "Variante für den GitHub-Dunkelmodus (mattschwarz). Slot 2 hell statt Graphit, sonst wäre er auf Schwarz unsichtbar.",
+    "bg": "#18191c",
+    "text": "#e8e9ec",
+    "muted": "#8e929b",
+    "accent": "#ff5a5f",
+    "accent2": "#6f84f0",
+    "filaments": ["#ff5a5f", "#d0d4db", "#6f84f0", "#ffb1b3"]
+  },
   "about": [
     { "icon": "school", "text": "Student @ HAW Landshut" },
     { "icon": "printer", "text": "3D printing on a Bambu Lab P1S – models on MakerWorld" },
