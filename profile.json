@@ -38,6 +38,8 @@
   "sections": {
     "skills":    true,
     "projects":  true,
+    "contributions": true,
+    "activity":  true,
     "languages": true,
     "traffic":   true
   }

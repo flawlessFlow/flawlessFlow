@@ -19,7 +19,7 @@ import os
 import re
 import sys
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
 
@@ -39,10 +39,28 @@ W = 1000                                                # Breite aller Vollbreit
 L = {
     "en": dict(printing="PRINTING", done="DONE", filaments="Loaded filaments", slots="AMS · {n} slots", slot="SLOT",
                updated="updated", no_desc="No description yet.", mix="Material mix", other="Other",
-               end="; end of print – thanks for stopping by"),
+               end="; end of print – thanks for stopping by",
+               contrib="Contributions", contrib_sub="commits, PRs, issues & reviews · last 12 months",
+               total="contributions", streak="current streak", longest="longest streak", days="{n} d",
+               created_commits="Created {c} commit{s} in {r} repositor{ies}", commits="{n} commit{s}",
+               created_repos="Created {n} repositor{ies}", private_repo="private repository",
+               more_private="+ {n} private", nothing="No activity yet this month.",
+               less="Less", more="More", weekdays=("Mon", "Wed", "Fri"),
+               months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+               months_long=["January","February","March","April","May","June","July","August",
+                            "September","October","November","December"]),
     "de": dict(printing="DRUCKT", done="FERTIG", filaments="Geladene Filamente", slots="AMS · {n} Slots", slot="SLOT",
                updated="aktualisiert", no_desc="Noch keine Beschreibung.", mix="Materialmix", other="Sonstige",
-               end="; Druck beendet – danke fürs Vorbeischauen"),
+               end="; Druck beendet – danke fürs Vorbeischauen",
+               contrib="Beiträge", contrib_sub="Commits, PRs, Issues & Reviews · letzte 12 Monate",
+               total="Beiträge", streak="aktuelle Serie", longest="längste Serie", days="{n} T",
+               created_commits="{c} Commit{s} in {r} Repositor{ies}", commits="{n} Commit{s}",
+               created_repos="{n} Repositor{ies} erstellt", private_repo="privates Repository",
+               more_private="+ {n} privat", nothing="Diesen Monat noch keine Aktivität.",
+               less="Weniger", more="Mehr", weekdays=("Mo", "Mi", "Fr"),
+               months=["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"],
+               months_long=["Januar","Februar","März","April","Mai","Juni","Juli","August",
+                            "September","Oktober","November","Dezember"]),
 }[CFG.get("lang", "en")]
 
 
@@ -395,6 +413,207 @@ def languages_svg(repos):
     return "".join(o)
 
 
+# ================================================================= Contributions & Aktivität
+# Ersatz für GitHubs eigenen Kalender + "Contribution activity" – im Skin-Stil.
+# Token: TRAFFIC_TOKEN (dein PAT, sieht auch private Repos) – sonst GITHUB_TOKEN (nur öffentlich).
+# Private Repos werden NIE mit Namen gezeigt, nur als Anzahl.
+
+GQL = """query($login:String!, $from:DateTime!) {
+  user(login:$login) {
+    year: contributionsCollection {
+      contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }
+    }
+    month: contributionsCollection(from:$from) {
+      commitContributionsByRepository(maxRepositories:10) {
+        repository { name isPrivate url } contributions { totalCount }
+      }
+      repositoryContributions(first:10) {
+        nodes { occurredAt repository { name isPrivate url primaryLanguage { name } } }
+      }
+    }
+  }
+}"""
+
+
+def gql(tok, now):
+    body = json.dumps({"query": GQL, "variables": {
+        "login": OWNER, "from": now.replace(day=1, hour=0, minute=0, second=0, microsecond=0).isoformat() + "Z"}})
+    req = urllib.request.Request("https://api.github.com/graphql", data=body.encode(), headers={
+        "Authorization": f"Bearer {tok}", "User-Agent": "profile-skin", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        res = json.load(r)
+    if res.get("errors"):
+        raise RuntimeError(res["errors"][0].get("message"))
+    return res["data"]["user"]
+
+
+def fetch_contrib():
+    now = datetime.now(timezone.utc).replace(tzinfo=None)
+    err = None
+    # erst dein PAT (zählt private Repos mit), bei Fehler der Standard-Token der Action
+    for tok in [t for t in (os.environ.get("TRAFFIC_TOKEN"), TOKEN) if t]:
+        try:
+            u = gql(tok, now)
+            break
+        except Exception as e:
+            err = e
+    else:
+        raise RuntimeError(err or "kein Token")
+    days = {d["date"]: d["contributionCount"]
+            for w in u["year"]["contributionCalendar"]["weeks"] for d in w["contributionDays"]}
+    commits = [(c["repository"], c["contributions"]["totalCount"]) for c in u["month"]["commitContributionsByRepository"]]
+    created = [(n["repository"], n["occurredAt"]) for n in u["month"]["repositoryContributions"]["nodes"]]
+    return dict(days=days, commits=commits, created=created, now=now)
+
+
+def demo_contrib():
+    """Sieht ungefähr aus wie dein echtes Profil (Stand Dez 2026)."""
+    import random
+    from datetime import timedelta
+    rnd, now = random.Random(7), datetime.now(timezone.utc).replace(tzinfo=None)
+    days = {}
+    for i in range(371):
+        d = (now - timedelta(days=i)).date()
+        days[d.isoformat()] = rnd.choice([0] * 9 + [1, 2, 3, 5, 8]) if i < 230 else 0
+    R = lambda n, p=False, lang=None: dict(name=n, isPrivate=p, url="#", primaryLanguage={"name": lang} if lang else None)
+    return dict(days=days, now=now,
+                commits=[(R("flawlessFlow"), 5), (R("Uni-DB-Praktikum4", True), 4),
+                         (R("Pluto27-Web", True), 2), (R("Uni-DB-Praktikum3", True), 1)],
+                created=[(R("flawlessFlow", False, "Python"), now.strftime("%Y-%m-04T10:00:00Z")),
+                         (R("Uni-DB-Praktikum4", True, "Java"), now.strftime("%Y-%m-01T10:00:00Z"))])
+
+
+def mix(c1, c2, t):
+    a = [int(c1[i:i+2], 16) for i in (1, 3, 5)]
+    b = [int(c2[i:i+2], 16) for i in (1, 3, 5)]
+    return "#" + "".join(f"{round(p + (q - p) * t):02x}" for p, q in zip(a, b))
+
+
+def streaks(days, today):
+    """(aktuelle, längste) Serie in Tagen. Heute ohne Beitrag bricht die Serie noch nicht."""
+    from datetime import timedelta
+    longest = run = 0
+    for k in sorted(days):
+        run = run + 1 if days[k] > 0 else 0
+        longest = max(longest, run)
+    cur, d = 0, today if days.get(today.isoformat(), 0) > 0 else today - timedelta(days=1)
+    while days.get(d.isoformat(), 0) > 0:
+        cur, d = cur + 1, d - timedelta(days=1)
+    return cur, longest
+
+
+def contrib_svg(c):
+    from datetime import timedelta
+    days, today = c["days"], c["now"].date()
+    col = FIL[2 % len(FIL)]                               # Beiträge in Filament 3 (Traffic nutzt Filament 1)
+    levels = [mix(T["card"], T["border"], .7)] + [mix(T["card"], col, k) for k in (.3, .55, .8, 1.0)]
+    start = today - timedelta(days=today.weekday()) - timedelta(weeks=52)
+    span = [start + timedelta(days=i) for i in range((today - start).days + 1)]
+    vals = [days.get(d.isoformat(), 0) for d in span]
+    nz = sorted(v for v in vals if v)
+    th = [nz[min(len(nz) - 1, int(p * len(nz)))] for p in (.25, .5, .75)] if nz else [1, 2, 3]
+    lvl = lambda v: 0 if v <= 0 else 1 + sum(v > t for t in th)
+    cur, longest = streaks(days, today)
+
+    cell, gap = 14, 3
+    step, left, top = cell + gap, 44, 96
+    w, h = left + 53 * step + 18, top + 7 * step + 46
+    o = [card(w, h, "<style>.k{animation:f .5s ease backwards}@keyframes f{from{opacity:0}}"
+                    "@media (prefers-reduced-motion:reduce){.k{animation:none}}</style>")]
+    o.append(f'<text x="20" y="32" fill="{T["text"]}" font-size="16" font-weight="600">{x(L["contrib"])}</text>')
+    o.append(f'<text x="20" y="50" fill="{T["muted"]}" font-size="11">{x(L["contrib_sub"])}</text>')
+    sx = w - 20
+    for val, cap in reversed([(sum(vals), L["total"]), (L["days"].format(n=cur), L["streak"]),
+                              (L["days"].format(n=longest), L["longest"])]):
+        o.append(f'<text x="{sx}" y="34" text-anchor="end" fill="{T["text"]}" font-size="18" font-weight="700">{val}</text>'
+                 f'<text x="{sx}" y="50" text-anchor="end" fill="{T["muted"]}" font-size="10">{cap}</text>')
+        sx -= 104
+    last = None
+    for wk in range(53):
+        d0 = start + timedelta(weeks=wk)
+        if d0.month != last and d0.day <= 7:
+            o.append(f'<text x="{left + wk*step}" y="{top-8}" fill="{T["muted"]}" font-size="10">{L["months"][d0.month-1]}</text>')
+            last = d0.month
+    for row, name in zip((0, 2, 4), L["weekdays"]):
+        o.append(f'<text x="{left-8}" y="{top + row*step + 11}" text-anchor="end" fill="{T["muted"]}" font-size="9">{name}</text>')
+    for i, (d, v) in enumerate(zip(span, vals)):
+        wk, row = divmod(i, 7)
+        o.append(f'<rect class="k" style="animation-delay:{wk*18}ms" x="{left + wk*step}" y="{top + row*step}" '
+                 f'width="{cell}" height="{cell}" rx="2" fill="{levels[lvl(v)]}">'
+                 f'<title>{d.strftime("%d.%m.%Y")}: {v}</title></rect>')
+    fy = top + 7 * step + 26
+    lx = w - 18 - 5 * step - 44
+    o.append(f'<text x="{lx-6}" y="{fy}" text-anchor="end" fill="{T["muted"]}" font-size="10">{L["less"]}</text>')
+    for j, cc in enumerate(levels):
+        o.append(f'<rect x="{lx + j*step}" y="{fy-10}" width="{cell}" height="{cell}" rx="2" fill="{cc}"/>')
+    o.append(f'<text x="{lx + 5*step + 2}" y="{fy}" fill="{T["muted"]}" font-size="10">{L["more"]}</text></svg>')
+    return "".join(o)
+
+
+def activity_svg(c):
+    """Aktivität des laufenden Monats wie bei GitHub – öffentliche Repos mit Namen, private anonym."""
+    now = c["now"]
+    pl = lambda n, en_s="s", de_s="s": "" if n == 1 else (en_s if CFG.get("lang", "en") == "en" else de_s)
+    rows = []                                              # (y-Abstand, svg) – Höhe ergibt sich am Ende
+    y = 34
+    o = []
+    o.append(f'<text x="24" y="{y}" fill="{T["muted"]}" font-family="{MONO}" font-size="12">'
+             f'{L["months_long"][now.month-1]} {now.year}</text>')
+    o.append(f'<rect x="{24 + tw(L["months_long"][now.month-1] + " 0000", 12) + 14}" y="{y-5}" '
+             f'width="{W - 48 - tw(L["months_long"][now.month-1] + " 0000", 12) - 14}" height="1" fill="{T["border"]}"/>')
+    commits = [cm for cm in c["commits"] if cm[1] > 0]
+    if not commits and not c["created"]:
+        o.append(f'<text x="24" y="{y+40}" fill="{T["muted"]}" font-size="13">{L["nothing"]}</text>')
+        y += 64
+    if commits:
+        y += 40
+        tot = sum(n for _, n in commits)
+        o.append(f'<circle cx="34" cy="{y-5}" r="9" fill="none" stroke="{FIL[0]}" stroke-width="2.5"/>'
+                 f'<text x="54" y="{y}" fill="{T["text"]}" font-size="15" font-weight="600">'
+                 f'{x(L["created_commits"].format(c=tot, s=pl(tot), r=len(commits), ies="ies" if len(commits)!=1 else "y"))}</text>')
+        mx = max(n for _, n in commits)
+        priv_i = 0
+        for i, (repo, n) in enumerate(commits):
+            y += 28
+            colr = FIL[i % len(FIL)]
+            if repo["isPrivate"]:
+                priv_i += 1
+                label = f'{L["private_repo"]} {priv_i}'
+                o.append(f'<text x="54" y="{y}" fill="{T["muted"]}" font-size="13" font-style="italic">{x(label)}</text>')
+            else:
+                o.append(f'<text x="54" y="{y}" fill="{T["text"]}" font-size="13">{x(OWNER)}/<tspan font-weight="600">{x(repo["name"])}</tspan></text>')
+            o.append(f'<text x="560" y="{y}" text-anchor="end" fill="{T["muted"]}" font-size="12">'
+                     f'{x(L["commits"].format(n=n, s=pl(n)))}</text>')
+            bw = 360 * n / mx
+            o.append(f'<rect x="590" y="{y-10}" width="360" height="10" rx="5" fill="{T["bg"]}"/>'
+                     f'<rect x="590" y="{y-10}" width="{bw:.1f}" height="10" rx="5" fill="{colr}"/>')
+    if c["created"]:
+        y += 46
+        n = len(c["created"])
+        o.append(f'<rect x="25" y="{y-14}" width="18" height="18" rx="4" fill="none" stroke="{FIL[1]}" stroke-width="2.5"/>'
+                 f'<text x="54" y="{y}" fill="{T["text"]}" font-size="15" font-weight="600">'
+                 f'{x(L["created_repos"].format(n=n, ies="ies" if n != 1 else "y"))}</text>')
+        priv = 0
+        for repo, at in c["created"]:
+            if repo["isPrivate"]:
+                priv += 1
+                continue
+            y += 28
+            d = datetime.fromisoformat(at.replace("Z", "+00:00"))
+            lang = (repo.get("primaryLanguage") or {}).get("name")
+            o.append(f'<text x="54" y="{y}" fill="{T["text"]}" font-size="13">{x(OWNER)}/<tspan font-weight="600">{x(repo["name"])}</tspan></text>')
+            if lang:
+                o.append(f'<circle cx="596" cy="{y-4}" r="5" fill="{FIL[1]}"/>'
+                         f'<text x="608" y="{y}" fill="{T["muted"]}" font-size="12">{x(lang)}</text>')
+            o.append(f'<text x="{W-24}" y="{y}" text-anchor="end" fill="{T["muted"]}" font-size="12">{d.strftime("%d.%m.")}</text>')
+        if priv:
+            y += 28
+            o.append(f'<text x="54" y="{y}" fill="{T["muted"]}" font-size="13" font-style="italic">'
+                     f'{x(L["more_private"].format(n=priv))}</text>')
+    h = y + 28
+    return card(W, h) + "".join(o) + "</svg>"
+
+
 # ================================================================= Footer
 def footer_svg():
     H = 56
@@ -418,16 +637,21 @@ def build_readme(parts):
     tpl = (ROOT / "README.template.md").read_text(encoding="utf-8")
     tpl = re.sub(r"<!--.*?-->\s*", "", tpl, count=1, flags=re.S)   # Erklär-Kommentar der Vorlage entfernen
     lines, out = tpl.split("\n"), []
-    for ln in lines:
-        m = re.fullmatch(r"\s*\{\{(\w+)\}\}\s*", ln)
+    ph = lambda ln: re.fullmatch(r"\s*\{\{(\w+)\}\}\s*", ln)
+    for i, ln in enumerate(lines):
+        m = ph(ln)
         if m:
             val = parts.get(m.group(1))
             if not val:
-                # leerer Abschnitt: Platzhalter + darüberstehende Überschrift weg
-                while out and not out[-1].strip():
-                    out.pop()
-                if out and out[-1].lstrip().startswith("#"):
-                    out.pop()
+                # leerer Abschnitt: Platzhalter weg – Überschrift nur, wenn darunter kein anderer
+                # gefüllter Platzhalter mehr folgt (z. B. Print log = Contributions + Aktivität)
+                nxt = next((l for l in lines[i+1:] if l.strip()), "")
+                keep = ph(nxt) and parts.get(ph(nxt).group(1))
+                if not keep:
+                    while out and not out[-1].strip():
+                        out.pop()
+                    if out and out[-1].lstrip().startswith("#"):
+                        out.pop()
                 continue
             out.append(val)
         else:
@@ -462,6 +686,18 @@ def main():
             cards.append(f'<a href="{x(r["html_url"])}">{img(f, r["name"], "49%")}</a>')
         # zwei Karten pro Zeile; GitHub bricht 49%-Bilder automatisch um
         parts["PROJECTS"] = '<p align="center">\n' + "\n".join(cards) + "\n</p>" if cards else ""
+
+    if sec.get("contributions", True) or sec.get("activity", True):
+        try:
+            c = demo_contrib() if demo else fetch_contrib()
+            if sec.get("contributions", True):
+                (ASSETS / "contributions.svg").write_text(contrib_svg(c), encoding="utf-8")
+                parts["CONTRIBUTIONS"] = img("assets/contributions.svg", "Contributions")
+            if sec.get("activity", True):
+                (ASSETS / "activity.svg").write_text(activity_svg(c), encoding="utf-8")
+                parts["ACTIVITY"] = img("assets/activity.svg", "Activity")
+        except Exception as e:                            # z. B. Token ohne GraphQL-Rechte -> Abschnitte weglassen
+            print(f"Contributions übersprungen: {e}")
 
     if sec.get("languages", True):
         svg = languages_svg(repos)

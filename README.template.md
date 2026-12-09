@@ -1,7 +1,7 @@
 <!--
   Vorlage fürs Profil. Frei editierbar – die Action ersetzt nur die {{PLATZHALTER}}
   und schreibt das Ergebnis nach README.md (die nicht von Hand bearbeiten).
-  Platzhalter: {{HEADER}} {{SKILLS}} {{PROJECTS}} {{LANGUAGES}} {{TRAFFIC}} {{LINKS}} {{FOOTER}}
+  Platzhalter: {{HEADER}} {{SKILLS}} {{PROJECTS}} {{CONTRIBUTIONS}} {{ACTIVITY}} {{LANGUAGES}} {{TRAFFIC}} {{LINKS}} {{FOOTER}}
   Ein Platzhalter, dessen Abschnitt in profile.json ausgeschaltet ist, verschwindet samt Zeile.
 -->
 
@@ -23,6 +23,11 @@ G28 ; home – ready for the next project
 
 ### 🖨️ On the print bed
 {{PROJECTS}}
+
+### 🧾 Print log
+{{CONTRIBUTIONS}}
+
+{{ACTIVITY}}
 
 ### 📊 Material mix
 {{LANGUAGES}}
