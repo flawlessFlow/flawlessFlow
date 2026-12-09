@@ -63,7 +63,7 @@ def _mix(c1, c2, t):
     return "#" + "".join(f"{round(x + (y - x) * t):02x}" for x, y in zip(a, b))
 
 
-if PROFILE.get("theme"):
+if PROFILE.get("theme", {}).get("card"):          # nur beim alten Theme-Format; neues Design baut build_profile.py
     _t = PROFILE["theme"]
     _acc = _t["filaments"][0]                           # erste Filamentfarbe = Traffic-Farbe
     PALETTES["profile"] = dict(bg=_t["card"], border=_t["border"], text=_t["text"], muted=_t["muted"],

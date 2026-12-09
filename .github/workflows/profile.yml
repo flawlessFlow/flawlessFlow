@@ -32,7 +32,7 @@ jobs:
         if: ${{ env.HAS_TOKEN == 'true' }}           # ohne Token übersprungen
         env:
           TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
-          THEMES: profile
+          THEMES: ""               # nur Daten sammeln – die Grafik baut build_profile.py
           METRIC: views
         run: python3 scripts/traffic_graph.py
 
