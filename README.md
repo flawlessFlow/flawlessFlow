@@ -1,36 +1,22 @@
 <!-- automatisch erzeugt – bitte README.template.md / profile.json bearbeiten -->
 <p align="center"><img src="assets/header.svg" alt="flawlessFlow" width="100%"></p>
 
-```gcode
-; ── flawlessFlow / start.gcode ─────────────────────────────
-M117 Hi, I'm Flo 👋
-; 🎓 student @ HS Landshut
-; 🖨️ printing on a Bambu Lab P1S + AMS – models on MakerWorld
-; 📱 building Android apps (Kotlin / Compose, Java)
-; 🧰 browser tools for makers – no server, no install
-; 🏠 Home Assistant tinkerer on a Raspberry Pi 5
-G28 ; home – ready for the next project
-```
+<p align="center"><img src="assets/about.svg" alt="About" width="100%"></p>
 
-### 🧵 Loaded filaments
-<img src="assets/skills.svg" alt="Skills" width="100%">
+<p align="center"><img src="assets/skills.svg" alt="Skills" width="100%"></p>
 
-### 🖨️ On the print bed
 <p align="center">
-<a href="https://github.com/flawlessFlow/makeit-wall"><img src="assets/repos/makeit-wall.svg" alt="makeit-wall" width="49%"></a>
+<a href="https://github.com/flawlessFlow/makeit-wall" title="MakeIt Wall – make it yours. Turn artwork into a multi-colour SKÅDIS-compatible pegboard wall: printable tiles, wall connectors and a ready-to-print 3MF for Bambu Studio. Runs 100 % in your browser."><img src="assets/repos/makeit-wall.svg" alt="makeit-wall" width="49%"></a>
 </p>
 
-### 🧾 Print log
-<img src="assets/contributions.svg" alt="Contributions" width="100%">
+<p align="center"><img src="assets/contributions.svg" alt="Contributions" width="100%"></p>
 
-<img src="assets/activity.svg" alt="Activity" width="100%">
+<p align="center"><img src="assets/activity.svg" alt="Activity" width="100%"></p>
 
-### 📊 Material mix
-<img src="assets/languages.svg" alt="Languages" width="100%">
+<p align="center"><img src="assets/languages.svg" alt="Languages" width="100%"></p>
 
-### 📈 Flow rate
-<img src="assets/traffic-profile.svg" alt="Repo traffic" width="100%">
+<p align="center"><img src="assets/traffic.svg" alt="Repo traffic" width="100%"></p>
 
-<p align="center"><a href="https://makerworld.com/de/@flowok">MakerWorld</a></p>
-
-<p align="center"><img src="assets/footer.svg" alt="end of print" width="100%"></p>
+<p align="center">
+<a href="https://makerworld.com/de/@flowok"><img src="assets/links/0.svg" alt="MakerWorld" width="220"></a>
+</p>
